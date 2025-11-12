@@ -1,0 +1,400 @@
+/* start of general section */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.width-100 {
+    width: 100%;
+}
+/* end of general section  */
+
+
+/* start of assignment */
+.parent {
+    display: grid;
+    grid-template-areas: 
+    "child1 child1 child2 child2"
+    "child1 child1 child2 child2"
+    "child3 child4 child5 child6"
+    "child3 child4 child5 child6"
+    "child7 child8 child8 child6"
+    "child7 child8 child8 child6"
+    "child9 child10 child11 child12";
+    grid-template-columns: repeat(4,1fr);
+    grid-template-rows: repeat(7,1fr);
+}
+.child {
+    
+}
+.child1 {
+    grid-area: child1;
+    display: flex;
+    flex-direction: row;
+    width: 80%;
+    margin: auto;
+    padding-top: 30px;
+}
+.child1 .child1-img img {
+    height: 50vh;
+}
+.child1 .child1-text {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 60%;
+}
+.child1 .child1-text h2 {
+    font-family: "Arvo", serif;
+    font-size: 24px;
+    font-weight: 500;
+    line-height: 1.2;
+    padding: 20px 0;
+}
+.child1 .child1-text p {
+    font-family: "Montserrat", sans-serif;
+    color: #9FA3B7;
+    font-weight: 500;
+}
+.child2 {
+    background-color:#F7F8F9;
+    grid-area: child2;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+.child2  .child2-text {
+    width: 60%;
+}
+.child2  .child2-text p{
+    font-family: "Montserrat", sans-serif;
+    color: #9FA3B7;
+    font-weight: 500;
+}
+.child2  .child2-text h1 {
+    font-family: "Arvo", serif;
+    font-size: 40px;
+    padding: 20px 0;
+    font-weight: 400;
+    line-height: 1.6;
+}
+.child2  .child2-text a {
+    color: #27B9C2;
+}
+.child3 {
+    background-color:#F05638;
+    grid-area: child3;
+    display: flex;
+    flex-direction:column;
+    justify-content: center;
+    align-items: center;
+}
+.child3 .child3-text {
+    text-align: center;
+}
+.child3 .child3-text h2 {
+    color: white;
+    font-family: "Arvo", serif;
+    font-size: 24px;
+    font-weight: 400;
+    line-height: 1.4;
+    padding: 20px 0;
+}
+.child3 .child3-text a {
+    color: yellowgreen;
+    text-decoration: none;
+}
+.child4 {
+    grid-area: child4;
+    display: flex;
+    flex-direction: column;
+    width: 50%;
+    margin: auto;
+    row-gap: 20px;
+}
+.child4 .child-text {
+    padding-top: 50px;
+    text-align: center;
+}
+.child4 .child-text p {
+    font-family: "Montserrat", sans-serif;
+    color: #9FA3B7;
+    font-weight: 500;
+}
+.child4 .child-text h2 {
+    font-family: "Arvo", serif;
+    font-size: 24px;
+    font-weight: 400;
+    line-height: 1.4;
+    padding: 20px 0;
+} 
+.child5 {
+    grid-area: child5;
+}
+.child5 .child5-text p {
+    font-family: "Montserrat", sans-serif;
+    color: #9FA3B7;
+    font-size: 16px;
+    font-weight: 400;
+    padding: 50px 50px 30px 0px;
+    line-height: 1.6;
+}
+.child5 .child5-text a {
+    color: #27C5DA;
+}
+.child6 {
+    background-color:#8F76BC;
+    grid-area: child6;
+    text-align: center;
+    padding: 100px 0;
+    color: white;
+   
+}
+.child6 .container{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+}
+.child6 .child6-p-img {
+    background-color: #8166B0;
+    width: 350px;
+    height: 350px;
+    border-radius: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    
+}
+.child6 .child6-p-img .icon {
+    background-color: #8B72B6;
+    padding: 7px;
+    border-radius: 20px;
+    margin: 15px 0;
+}
+.child6 .child6-p-img .icon i {
+    color: yellow;
+    margin: 0 5px ;
+}
+.child6 .child6-p-img .child6-img {
+    width: 50%;
+    
+} 
+.child6 .child6-text h2 {
+    font-family: "Arvo", serif;
+    font-size: 30px;
+    font-weight: 700;
+    line-height: 1.4;
+    padding: 20px 0;
+}
+.child6 .child6-text p {
+    font-family: "Montserrat", sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    width: 300px;
+}
+.child6 button {
+   margin: 30px 0;
+   background-color: #FFC80A;
+   padding: 20px 40px;
+   color: black;
+   border: 0;
+   border-radius: 50px;
+   font-size: 14px;
+}
+.child7 {
+    text-align: center;
+    grid-area: child7;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    width: 80%;
+    margin: auto;
+}
+.child7 .child7-text h2 {
+    font-family: "Arvo", serif;
+    font-size: 24px;
+    font-weight: 400;
+    line-height: 1.4;
+    padding: 20px 0 30px 0;
+}
+.child7 .child7-text a {
+    color: #27B9C2;
+    text-decoration: none;
+} 
+.child8 {
+    background-color:#93B6B7;
+    grid-area: child8;
+   text-align: center;
+   display: flex;
+   flex-direction: column;
+
+} 
+.child8 .child8-img {
+    width: 60%;
+    margin: auto;
+}
+.child8 .child8-text h2 {
+    color: white;
+    padding-top: 50px;
+    font-family: "Arvo", serif;
+    font-size: 24px;
+    font-weight: 600;
+    line-height: 1.4;
+}
+.child9 {
+    background-color:#38D5F4;
+    grid-area: child9;
+    display: flex;
+    justify-content: center;
+}
+.child9 .child9-text {
+    background-color: #35CFED;
+    width: 220px;
+    height: 220px;
+    border-radius: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+.child9 .child9-text  i {
+    font-size: 35px;
+    color: yellow;
+}
+.child9 .child9-text  h2 {
+    font-family: "Arvo", serif;
+    font-size: 22px;
+    font-weight:400;
+    text-align: center;
+    color: white;
+    padding: 15px 0;
+}
+.child10 {
+    grid-area: child10;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+.child10 .child10-text {
+    background-color: #7BC424;
+    width: fit-content;
+    border-radius: 5px;
+    color: white;
+    padding: 5px;
+}
+.child10 .child10-text p {
+    font-size: 12px;
+    font-weight: 500;
+}
+.child10 h2 {
+    font-family: "Arvo", serif;
+    font-size: 22px;
+    font-weight:400;
+    padding: 15px 0;
+    width: 60%;
+    text-align: center;
+}
+.child11 {
+    background-color:#2C2C2C;
+    grid-area: child11;
+    display: flex;
+    justify-content: center;
+}
+.child11 .child11-img {
+    height: 25vh;
+}
+.child11 .child11-img img {
+    width: 80%;
+    height: 100%;
+    margin: auto;
+}
+.child12 {
+    background-color:#2C2C2C;
+    grid-area: child12;
+    display: flex;
+    align-items: center;
+}
+.child12 h2 {
+    font-family: "Arvo", serif;
+    font-size: 22px;
+    font-weight:400;
+    color: white;
+    width: 60%;
+}
+@media screen and (max-width:991px){
+    .parent {
+    display: grid;
+    grid-template-areas: 
+    "child2 child2"
+    "child2 child2"
+    "child1 child1"
+    "child1 child1"
+    "child3 child7"
+    "child3 child7"
+    "child4 child5"
+    "child4 child5"
+    "child9 child6"
+    "child9 child6"
+    "child8 child6"
+    "child8 child6"
+    "child10 child10"
+    "child11 child12"
+    "child11 child12";
+    grid-template-columns: repeat(2,1fr);
+    grid-template-rows:repeat(15,1fr) ;
+    }
+    .child9 {
+        display: flex;
+        align-items: center;
+    }
+    .child11 {
+        display: flex;
+        align-items: center;
+    }
+}
+
+@media screen and (max-width:480px){
+    .parent {
+        display: grid;
+    grid-template-areas: 
+    "child2"
+    "child2"
+    "child1"
+    "child1"
+    "child1"
+    "child3"
+    "child3"
+    "child7"
+    "child7"
+    "child4"
+    "child4"
+    "child4"
+    "child5"
+    "child9"
+    "child8"
+    "child8"
+    "child6"
+    "child6"
+    "child6"
+    "child6"
+    "child10"
+    "child11"
+    "child11"
+    "child12";
+    grid-template-columns: repeat(1,1fr);
+    grid-template-rows: repeat(24,1fr);
+    }
+    .child12{
+        display: flex;
+        justify-content: center;
+    }
+    .child5{
+        display: flex;
+        align-items: center;
+    }
+}
+/* end of assignment  */

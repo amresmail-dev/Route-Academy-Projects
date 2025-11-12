@@ -1,0 +1,346 @@
+/* start of general section */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+   
+}
+body{
+    font-family: "Alegreya Sans", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}
+.container{
+    width:90%;
+    margin: auto ;
+    
+}
+.clear-fix {
+    clear: both;
+}
+html {
+    scroll-behavior: smooth;
+}
+/* end of general section */
+/* start of home section */
+.nav-bar{
+  height: 100px;
+  position: fixed;
+  z-index: 999;
+  top: 0;
+  right: 0;
+  left: 0;
+  background-color: rgba(0,0 ,0 ,.5);
+  
+ }
+.nav-bar .nav-bar-img{
+    float: left;
+    margin-top: 15px;
+    
+}
+.nav-bar .nav-bar-img img {
+    width: 200px;
+}
+.nav-bar ul {
+    float: right;
+    margin-top: 30px;
+}
+.nav-bar ul li {
+    float: left;
+    margin: auto;
+    margin: 0 15px;
+    font-size: 18px;
+    list-style:none;
+}
+.nav-bar ul li a {
+    color: white;
+    text-decoration: none;    
+}
+     
+.home{
+    background-image: url("images/drew-coffman-1872.jpg");
+    background-size:cover;
+    background-position: center;
+    height: 120vh;
+    overflow: auto;
+}
+ .home .home-caption{
+  text-align: center;
+  padding-top: 200px;
+  color: white;
+}
+.home .home-caption p{
+    margin-bottom: 20px;
+    font-size: 24px;
+}
+.home .home-caption h1 {
+    margin-bottom: 20px;
+    font-size: 60px;
+    font-weight:400;
+    font-family: "Alegreya", serif;
+}
+.home .home-caption .paragraph {
+    width: 700px;
+    margin: auto;
+    line-height: 40px;
+}
+
+.home .home-caption .btns {
+    margin-top: 50px;
+}
+
+.home .home-caption a {
+    text-decoration: none;
+    padding: 15px 28px;
+    font-size: 18px;
+    color: white;
+    border-radius: 5px; 
+    margin: 0 5px; 
+    
+}
+.home .home-caption .btn1 {
+    background-color: #947F5E;
+    border: 2px solid transparent; 
+    transition: .4s all;
+}
+.home .home-caption .btn1:hover {
+    background-color: white;
+    color: #947F5E ;
+}
+
+.home .home-caption .btn2 {
+    border: 2px solid white;
+    background-color: transparent;
+    transition: .4s all;
+}
+.home .home-caption .btn2:hover {
+    background-color: #947F5E;
+    border: 0;
+}
+/* end of home section */
+/* start of who we are  */
+.who-we-are {
+   padding: 100px 0;
+}
+
+.who-we-are .who-we-are-photo {
+width: 46%;
+display: inline-block;
+vertical-align:top
+
+}
+.who-we-are .who-we-are-photo img {
+    width: 100%;
+}
+.who-we-are .who-we-are-text {
+width: 46%;
+display: inline-block;
+margin-left: 80px;
+}
+.who-we-are .who-we-are-text h2{
+    font-family: "Alegreya", serif;
+    font-size: 34px;
+    font-weight: 200;
+    margin-top: 40px;
+    line-height: 1.4;
+}
+.who-we-are .who-we-are-text p{
+margin-top: 40px;
+font-size: 17px;
+}
+.who-we-are .who-we-are-text ul li {
+list-style: none;
+}
+.who-we-are .who-we-are-text ul li i{
+color: #8E7754;
+width: 42px;
+height: 42px;
+border: 1px solid #8E7754;
+border-radius:100%;
+font-size: 23px;
+text-align: center;
+padding: 7px;
+}
+.who-we-are .who-we-are-text ul li p {
+    display:inline-block;
+    margin-left: 15px;
+}
+/* end of who we are  */
+/* start of location section */
+
+.location{
+background-color: #F8F8F8;
+padding: 100px 0;
+}
+.location-text{
+    width: 46%;
+    float: left;
+}
+.location-text h2 {
+    font-family: "Alegreya", serif;
+    font-size: 34px;
+    font-weight: 200;
+    margin-top: 50px;
+    line-height: 1.4;
+}
+.location-text p {
+    margin-top: 40px;
+    font-size: 18px;
+    line-height: 2.2;
+}
+.location-image {
+    width: 46%;
+    vertical-align: top;
+   float: right;
+}
+.location-image img {
+    width: 100%;
+}
+/* end of location section */
+/* start of our baking section */
+.our-backing {
+padding: 100px 0;
+text-align: center;
+}
+.our-backing h2 {
+    font-family: "Alegreya", serif;
+    font-size: 34px;
+    font-weight: 200;
+    line-height: 1.4;
+}
+.our-backing p {
+    font-size: 18px;
+    line-height: 2.2;
+    margin: 20px 0 50px 0;
+}
+.our-backing .items {
+   width: 33.33333%; 
+   float: left;
+}
+.our-backing .items .items-inner {
+    margin: 0 20px;
+}
+.our-backing .items img {
+  width: 100%;
+}
+.our-backing .items h3 {
+    margin-top: 20px;
+    font-family: "Alegreya", serif;
+    font-size: 25px;
+    font-weight: 200;
+    line-height: 1.2;
+}
+/* end of our baking section */
+/* start of contact section */
+.contact{
+    background-color: #F8F8F8;
+    padding: 100px 0;
+}
+.contact-text{
+    width: 46%;
+    float: left;
+}
+.contact-text h2 {
+    font-family: "Alegreya", serif;
+    font-size: 34px;
+    font-weight: 100;
+    line-height: 1.4;
+    margin-bottom: 30px;
+}
+.contact-text p {
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+.contact-text ul li {
+    list-style: none;
+}
+.contact-text ul li i {
+   
+    color: white;
+    font-size: 20px;
+    background-color: #8E7754;
+    width: 40px;
+    height: 40px;
+    border-radius: 100%;
+    text-align: center;
+    padding: 8px;
+}
+.contact-text ul li p {
+    display: inline-block;
+    margin-left: 20px;
+    line-height: 1.8px;
+}
+.contact .contact-map {
+    width: 46%;
+    height: 70vh;
+    float: right;
+}
+.contact .contact-map iframe {
+    width: 100%;
+    height: 70vh;
+}
+/* end of contact section */
+
+/* start of system section */
+.system{
+    background-color: #403D38;
+    padding:50px 0;
+    
+}
+.system .system-items {
+    width: 25%;
+    float: left;
+ }
+.system .system-items h4 {
+    color: white;
+    margin: 20px 0;
+    font-family: "Alegreya", serif;
+    font-size: 20px;
+    font-weight: 200;
+    line-height: 1.2;
+ }
+.system .system-items p {
+    margin-bottom: 20px;
+    font-size: 18px;
+    line-height: 2.2;
+    width: 300px;
+    color: #969696;
+ }
+ .system .system-items li {
+    list-style:none;
+    color: #969696;
+ }
+ .system .system-items li p{
+    display: inline-block;
+    margin-left: 5px;
+ }
+ /* end of system section */
+
+ /* start of last section */
+.last{
+    background-color: #353330;
+    text-align: center;
+    color: #969696;
+    padding-bottom: 100px;
+}
+.last .last-image {
+    padding: 50px 0 30px 0;
+}
+.last p {
+    font-size: 18px;
+    line-height: 2.2;
+    margin-bottom: 30px;
+}
+.last .last-icons i{
+    font-size: 30px;
+    color: #969696;
+    margin: 0 5px;
+    width: 48px;
+    height: 48px;
+    border: 1px solid transparent;
+    border-radius: 100%;
+    background-color: #484540;
+    text-align: center;
+    padding: 5px;
+}
+ /* end of last section */
